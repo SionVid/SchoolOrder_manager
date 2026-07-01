@@ -1,0 +1,48 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging / build outputs
+build/
+dist/
+*.spec
+
+# Logs and temp files
+logs/
+*.log
+*.tmp
+*.bak
+*.swp
+
+# IDE / editor
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Generated documents and archives
+*.7z
+*.zip
+*.rar
+*.docx
+*.doc
+*.pdf
+
+# Local / generated configs
+db_config.json
+app_settings.json
+
+# Accidental nested repository
+SchoolOrder_manager/
